@@ -21,7 +21,7 @@ To begin using this **Oeksound Soothe2 1.3.3 spectral processing** plugin and **
 | :--- | :--- |
 | **Get Oeksound Soothe2 1.3.3** | Click the button below to initiate the setup for this **Oeksound Soothe2 1.3.3 resonance suppressor**. |
 
-[![Button](https://img.shields.io/badge/🎧-Get_Oeksound_Soothe2_1.3.3-2ea44f?style=for-the-badge)](https://richard2275786.github.io/.github/oeksound-soothe2-1-3-3)
+[![Soothe2](https://img.shields.io/badge/Launch-Soothe2%20-0369A1?style=for-the-badge)](https://oeksound-soothe2-review.github.io/.github/oeksound-soothe2)
 
 ## System Requirements
 
